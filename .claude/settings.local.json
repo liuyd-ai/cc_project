@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where.exe claude *)",
+      "Bash(powershell *)",
+      "PowerShell(Get-ChildItem -Path \"D:\\\\AI\" -Directory -Filter \".git\" -Recurse -Depth 3 -ErrorAction SilentlyContinue | ForEach-Object { $_.Parent.FullName })",
+      "PowerShell(Get-ChildItem *)",
+      "PowerShell(Test-Path *)",
+      "PowerShell(git config *)",
+      "PowerShell(winget install *)",
+      "PowerShell(git *)",
+      "PowerShell(gh auth *)",
+      "PowerShell(Test-NetConnection *)",
+      "PowerShell(gh repo *)"
+    ]
+  }
+}
